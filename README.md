@@ -1,29 +1,45 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="docs/readme/head-phone.svg"><img src="docs/readme/head.svg" alt="술탄의 게임 · 비공식 한국어 패치" width="100%"></picture></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/download/v1.0.0/sultans-game-ko-patch-v1.0.0.zip"><picture><source media="(max-width: 600px)" srcset="docs/readme/cards/head-phone.svg"><img src="docs/readme/cards/head.svg" alt="술탄의 게임 비공식 한국어 패치 ZIP 받기" width="100%"></picture></a></p>
 
-<p align="center"><b>Sultan’s Game 비공식 한국어 패치</b><br>
-Windows 64비트 · Steam 빌드 <code>25901963</code></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/download/v1.0.0/sultans-game-ko-patch-v1.0.0.zip"><b>한국어 패치 v1.0.0 받기</b></a>　·　Windows 64비트　·　Steam 빌드 <code>25901963</code></p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/download/v1.0.0/sultans-game-ko-patch-v1.0.0.zip"><img src="docs/readme/download.svg" width="288" alt="한국어 패치 ZIP 받기"></a><br>
-<a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/tag/v1.0.0">v1.0.0 배포 안내</a> · <a href="https://store.steampowered.com/app/3117820/Sultans_Game/?l=koreana">Steam에서 보기</a></p>
+<p align="center">카드를 고르면 해당 안내로 이동합니다.</p>
 
-**적용 후 게임 언어를 한국어로 설정하세요.**<br>
-대화와 선택지, 카드, 메뉴와 안내 그림을 한국어로 옮겼습니다. 기존 언어도 계속 사용할 수 있습니다. 시작 경고를 한국어로 바꾸면 게임 언어를 바꿔도 경고는 한국어로 표시됩니다.
+<p align="center"><a href="#처음-적용"><img src="docs/readme/cards/first.svg" alt="처음 적용" width="22%"></a> <a href="#갱신"><img src="docs/readme/cards/update.svg" alt="갱신" width="22%"></a> <a href="#원본-복구"><img src="docs/readme/cards/restore.svg" alt="원본 복구" width="22%"></a> <a href="#글자-설정"><img src="docs/readme/cards/letters.svg" alt="글자 설정" width="22%"></a></p>
 
-## <img src="docs/readme/book.svg" width="32" alt=""> 처음 적용하기
+## 처음 적용
 
-`sultans-game-ko-patch-v1.0.0.zip` 하나만 받으세요. 게임이 설치된 드라이브의 권장 여유 공간은 600MB 이상입니다.
+1. 게임을 종료하고 ZIP을 **게임 폴더 밖**에 모두 푸세요. 설치할 드라이브에 여유 공간을 600MB 이상 확보하세요.
+2. **술탄의 게임 한글패치.exe**를 실행하고 책 카드 **처음 적용**을 고르세요.
+3. **폴더 확인 · 변경**에서 게임과 원본 보관 폴더를 확인하세요. 보관 폴더는 게임 폴더 밖의 **같은 NTFS 드라이브**에 두세요.
+4. **적용 준비**를 눌러 바뀔 파일을 읽고, 동의란에 표시한 뒤 **적용하기**를 누르세요.
+5. 게임을 열고 왼쪽 아래 **톱니바퀴**를 누르세요. **Graphics &amp; Audio → Graphics → Language**에서 **한국어**를 선택하세요.
 
-1. 게임을 종료하고 ZIP의 압축을 **게임 폴더 밖**에 모두 푸세요.
-2. **술탄의 게임 한글패치.exe**를 실행하고 아래쪽 책 카드 **처음 적용**을 선택하세요.
-3. **게임 폴더**와 **원본 보관 폴더**를 확인하세요. 경로를 바꾸려면 **폴더 확인 · 변경**을 펼치세요. 원본을 게임 폴더 밖의 **같은 NTFS 드라이브**에 보관하면 글자 설정도 함께 적용됩니다.
-4. 오른쪽 아래 **적용 준비**를 누르세요. 바뀔 파일과 보관 위치를 확인하고 동의란에 표시한 뒤 **적용하기**를 누르세요.
-5. 완료되면 게임을 실행하고 언어 설정에서 **한국어**를 선택하세요.
+> **설치기와 원본 보관 폴더, 글자 보관 폴더를 남겨 두세요.** `원본-보관-` 폴더 안의 `restore.json`은 복구에 필요합니다. 글자 설정을 적용하면 그 옆에 `글자-보관-` 폴더도 생깁니다. 게임이나 두 폴더의 위치 또는 이름을 바꾸려면 먼저 **원본 복구**를 진행하세요.
 
-> **설치기와 원본 보관 폴더를 남겨 두세요.** `원본-보관-`으로 시작하는 폴더 안의 `restore.json`은 복구에 필요합니다. 글자 설정을 적용하면 그 옆에 `글자-보관-` 폴더도 생깁니다. 게임이나 두 보관 폴더의 위치 또는 이름을 바꾸려면 먼저 **원본 복구**를 진행하세요.
+대화와 선택지, 카드, 메뉴와 안내 그림을 한국어로 옮겼습니다. 기존 언어도 계속 사용할 수 있습니다. 한국어로 변경한 시작 경고는 다른 언어를 선택해도 한국어로 표시됩니다.
 
-<p align="center"><img src="docs/readme/rule.svg" width="100%" alt=""></p>
+## 갱신
 
-## <img src="docs/readme/pen.svg" width="32" alt=""> 글자 설정
+**이 패치의 이전 검증판 v7을 쓰는 경우**에만 모래시계 카드를 선택하세요. 처음 설치한다면 책 카드로 시작하세요.
+
+게임을 종료하고 **갱신**에서 이전 판의 `restore.json`이 있는 원본 보관 폴더를 지정하세요. **갱신 준비**로 확인한 뒤 동의하고 **갱신하기**를 누르세요. 완료 후에는 새로 표시되는 보관 폴더를 사용합니다.
+
+## 원본 복구
+
+### F5 기능만 분리하기
+
+게임을 종료한 뒤 직접 복사한 `version.dll`과 이 기능이 만든 `sultan-ko-live.ini`가 있으면 게임 폴더 밖으로 옮기세요. 다른 프로그램이 설치한 동명의 파일은 그대로 두세요. 한국어 패치는 유지됩니다.
+
+### 한국어 패치를 원본으로 복구하기
+
+1. 게임의 언어를 한국어 이외의 언어로 바꾸고 게임을 종료하세요.
+2. 선택 기능을 사용했다면 위 방법으로 먼저 분리하세요.
+3. 설치기에서 두루마리 카드 **원본 복구**를 선택하세요. **복구할 원본 폴더**에 이번에 만든 원본 보관 폴더를 지정하세요.
+4. **복구 준비**를 누르세요. 목록을 확인하고 동의란에 표시한 뒤 **복구하기**를 누르세요. 복구가 끝날 때까지 게임을 실행하지 마세요.
+
+글자 설정과 시작 경고도 원래대로 돌아갑니다. 설치와 복구 과정에서 게임 저장 데이터는 변경하지 않습니다.
+
+## 글자 설정
 
 ### 게임을 종료하고 설치기에서 바꾸기
 
@@ -47,22 +63,7 @@ Windows 64비트 · Steam 빌드 <code>25901963</code></p>
 
 게임 안에서 저장한 설정은 게임 폴더의 `sultan-ko-live.ini`에 남습니다. 설치기에서 저장한 글자 설정과는 별개입니다.
 
-## <img src="docs/readme/rewind.svg" width="32" alt=""> 되돌리기
-
-### F5 기능만 분리하기
-
-게임을 종료한 뒤 직접 복사한 `version.dll`과 이 기능이 만든 `sultan-ko-live.ini`가 있으면 게임 폴더 밖으로 옮기세요. 다른 프로그램이 설치한 동명의 파일은 그대로 두세요. 한국어 패치는 유지됩니다.
-
-### 한국어 패치를 원본으로 복구하기
-
-1. 게임의 언어를 한국어 이외의 언어로 바꾸고 게임을 종료하세요.
-2. 선택 기능을 사용했다면 위 방법으로 먼저 분리하세요.
-3. 설치기에서 두루마리 카드 **원본 복구**를 선택하세요. **복구할 원본 폴더**에 이번에 만든 원본 보관 폴더를 지정하세요.
-4. **복구 준비**를 누르세요. 목록을 확인하고 동의란에 표시한 뒤 **복구하기**를 누르세요. 복구가 끝날 때까지 게임을 실행하지 마세요.
-
-글자 설정과 시작 경고도 원래대로 돌아갑니다. 설치와 복구 과정에서 게임 저장 데이터는 변경하지 않습니다.
-
-## <img src="docs/readme/info.svg" width="32" alt=""> 자주 묻는 질문
+## 자주 묻는 질문
 
 <details>
 <summary><b>게임 폴더는 어디에 있나요?</b></summary>
@@ -75,13 +76,6 @@ Steam 라이브러리에서 게임을 우클릭하고 **관리 → 로컬 파일
 <summary><b>기존 파일이 달라서 적용이 중단됩니다.</b></summary>
 
 이 패치는 Steam 빌드 `25901963` 전용입니다. 다른 버전이거나 기존 패치가 적용되어 원본과 다르면 중단합니다. 한국어 폴더가 이미 있어도 덮어쓰지 않습니다. 다른 패치로 변경한 파일은 해당 패치의 복구 방법을 따르세요. 기존 파일이나 원본 보관 폴더를 임의로 지우지 마세요.
-
-</details>
-
-<details>
-<summary><b>언제 갱신 카드를 사용하나요?</b></summary>
-
-모래시계 카드 **갱신**은 이 패치의 이전 검증판 v7 전용입니다. 이전 판의 `restore.json`이 있는 보관 폴더를 지정하고 **갱신 준비**를 누르세요. 내용을 확인하고 동의한 뒤 **갱신하기**를 누르세요. 이후에는 새로 표시되는 보관 폴더를 사용합니다.
 
 </details>
 
@@ -113,6 +107,8 @@ Steam 라이브러리에서 게임을 우클릭하고 **관리 → 로컬 파일
 SHA-256 `b7c32dfcb55f2ff6d3e1279876194d7e546415a05d2be30a2b63ee268665e313`
 
 </details>
+
+<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/tag/v1.0.0">배포 안내</a>　·　<a href="https://store.steampowered.com/app/3117820/Sultans_Game/?l=koreana">Steam에서 보기</a></p>
 
 ## 이용 안내
 
