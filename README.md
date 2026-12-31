@@ -1,10 +1,20 @@
-<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/download/v1.0.0/sultans-game-ko-patch-v1.0.0.zip"><picture><source media="(max-width: 600px)" srcset="docs/readme/cards/head-phone.svg"><img src="docs/readme/cards/head.svg" alt="술탄의 게임 비공식 한국어 패치 ZIP 받기" width="100%"></picture></a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/download/v1.0.1/sultans-game-ko-patch-v1.0.1.zip"><picture><source media="(max-width: 600px)" srcset="docs/readme/cards/head-phone.svg"><img src="docs/readme/cards/head.svg" alt="술탄의 게임 비공식 한국어 패치 ZIP 받기" width="100%"></picture></a></p>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/download/v1.0.0/sultans-game-ko-patch-v1.0.0.zip"><b>한국어 패치 v1.0.0 받기</b></a>　·　Windows 64비트　·　Steam 빌드 <code>25901963</code></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/download/v1.0.1/sultans-game-ko-patch-v1.0.1.zip"><b>한국어 패치 v1.0.1 받기</b></a>　·　Windows 64비트　·　Steam 빌드 <code>25901963</code></p>
 
 <p align="center">카드를 고르면 해당 안내로 이동합니다.</p>
 
 <p align="center"><a href="#처음-적용"><img src="docs/readme/cards/first.svg" alt="처음 적용" width="22%"></a> <a href="#갱신"><img src="docs/readme/cards/update.svg" alt="갱신" width="22%"></a> <a href="#원본-복구"><img src="docs/readme/cards/restore.svg" alt="원본 복구" width="22%"></a> <a href="#글자-설정"><img src="docs/readme/cards/letters.svg" alt="글자 설정" width="22%"></a></p>
+
+## 1.0.1에서 바뀐 점
+
+- 긴 결말 제목이 본문을 덮지 않도록 한 줄에 맞춰 줄입니다.
+- 술탄 카드 등급 안내 그림의 거꾸로 된 설명을 바로잡았습니다. 대상의 등급은 술탄 카드와 같거나 더 높아야 합니다.
+- 등급 이름을 암석 · 청동 · 백은 · 황금으로 통일하고, 여러 사건에 나오는 카드 칸 설명의 말투를 맞췄습니다.
+- 설정 파일이 깨져도 게임 안 글자 설정을 다시 저장할 수 있습니다. 깨진 파일은 `sultan-ko-live.ini.bak`에 남습니다.
+- 1.0.0에서 원본으로 되돌리지 않고 바로 갱신할 수 있습니다. 글자 설정도 그대로 이어집니다.
+
+결말 제목은 게임 자료로 계산해 맞췄습니다. 가장 긴 제목이 실제 화면에서 한 줄로 보이는지는 아직 확인하지 못했습니다.
 
 ## 처음 적용
 
@@ -20,9 +30,17 @@
 
 ## 갱신
 
-**이 패치의 이전 검증판 v7을 쓰는 경우**에만 모래시계 카드를 선택하세요. 처음 설치한다면 책 카드로 시작하세요.
+**1.0.0을 쓰고 있다면** 원본으로 되돌릴 필요가 없습니다. 게임을 종료하고 새 ZIP을 게임 폴더 밖에 푸세요.
 
-게임을 종료하고 **갱신**에서 이전 판의 `restore.json`이 있는 원본 보관 폴더를 지정하세요. **갱신 준비**로 확인한 뒤 동의하고 **갱신하기**를 누르세요. 완료 후에는 새로 표시되는 보관 폴더를 사용합니다.
+1. 새 **술탄의 게임 한글패치.exe**에서 모래시계 카드 **갱신**을 고르세요.
+2. 처음 적용할 때 만든 `원본-보관-` 폴더를 지정하고 **갱신 준비**를 누르세요. 폴더 안에 `restore.json`이 있어야 합니다.
+3. 바뀔 파일을 확인하고 동의한 뒤 **갱신하기**를 누르세요.
+
+게임이 있는 드라이브에 여유 공간이 600MB 이상 필요합니다. 갱신한 뒤에도 **같은 보관 폴더**를 그대로 사용합니다. 글자 설정과 저장 데이터는 그대로 남습니다. 도중에 멈췄다면 같은 폴더로 다시 갱신하세요. 1.0.0으로 돌아가려면 **원본 복구**를 마친 뒤 1.0.0 설치기로 다시 적용하세요.
+
+`version.dll`을 직접 넣어 F5 기능을 쓰고 있다면 게임을 종료하고 새 ZIP의 `선택-F5/version.dll`로 바꾸세요. `sultan-ko-live.ini`는 그대로 두세요.
+
+공개 전 검증판 v7을 쓰고 있다면 **원본 복구**를 마친 뒤 새 판을 적용하세요.
 
 ## 원본 복구
 
@@ -54,7 +72,7 @@
 
 **한국어 번역만 필요하다면 이 단계는 건너뛰세요.** 게임 안에서 바로 바꾸는 기능은 설치기와 별도로 설치하고 제거합니다.
 
-> **게임 폴더에 이미 `version.dll`이나 `sultan-ko-live.ini`가 있다면 덮어쓰지 마세요.** 기존 파일을 그대로 두고 기본 한국어 패치만 사용하세요.
+> **게임 폴더에 다른 프로그램이 넣은 `version.dll`이나 `sultan-ko-live.ini`가 있다면 덮어쓰지 마세요.** 기존 파일을 그대로 두고 기본 한국어 패치만 사용하세요.
 
 1. 한국어 패치를 적용한 뒤 게임을 종료하세요.
 2. 압축을 푼 곳의 `선택-F5` 폴더에서 **`version.dll` 하나만** `Sultan's Game.exe`와 같은 폴더로 복사하세요. `Sultan's Game_Data` 안에 넣지 마세요.
@@ -85,7 +103,7 @@ Steam 라이브러리에서 게임을 우클릭하고 **관리 → 로컬 파일
 게임을 실행하지 말고 설치기와 보관 폴더를 그대로 두세요. 중단된 작업에 따라 다음과 같이 확인하세요.
 
 - **처음 적용 또는 원본 복구** 중이었다면 **원본 복구**에서 해당 보관 폴더를 선택하고 **파일 검사**를 누르세요.
-- **갱신** 중이었다면 두 보관 폴더를 모두 남겨 두세요. **갱신**에서 이전 판의 보관 폴더를 다시 선택하고 검사하세요.
+- **갱신** 중이었다면 보관 폴더를 남겨 두세요. **갱신**에서 같은 보관 폴더를 다시 선택하고 갱신을 마치세요.
 - **글자 설정** 중이었다면 **글자 설정**에서 같은 보관 폴더를 선택해 다시 검사하세요. 설정 복구 안내가 나타나면 **기존 설정 복구**를 누르세요.
 
 </details>
@@ -100,15 +118,15 @@ Steam 라이브러리에서 게임을 우클릭하고 **관리 → 로컬 파일
 <details>
 <summary><b>다운로드 파일 확인</b></summary>
 
-파일명 `sultans-game-ko-patch-v1.0.0.zip`
+파일명 `sultans-game-ko-patch-v1.0.1.zip`
 
-크기 14,639,950바이트
+크기 14,653,418바이트
 
-SHA-256 `b7c32dfcb55f2ff6d3e1279876194d7e546415a05d2be30a2b63ee268665e313`
+SHA-256 `8638a8ad9f07a2b9ee6671f9db6019725c999d04945229c21417e24ca608058d`
 
 </details>
 
-<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/tag/v1.0.0">배포 안내</a>　·　<a href="https://store.steampowered.com/app/3117820/Sultans_Game/?l=koreana">Steam에서 보기</a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/sultans-game-ko-patch/releases/tag/v1.0.1">배포 안내</a>　·　<a href="https://store.steampowered.com/app/3117820/Sultans_Game/?l=koreana">Steam에서 보기</a></p>
 
 ## 이용 안내
 
